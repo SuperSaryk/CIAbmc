@@ -11,7 +11,6 @@ A practical JavaScript tool designed to bridge the gap between web layouts and p
 ## 🛠️ Built With
 
 * **JavaScript (ES6+)** - Core logic for file manipulation.
-* *(Optional - fill in if you use specific libraries, e.g., html2pdf.js, pdf-parse, or puppeteer)*
 
 ## 📦 Getting Started
 
